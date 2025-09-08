@@ -1,2 +1,2 @@
 # first-demo
-this is first demo for git and github class
+this is first demo for git and github class.
